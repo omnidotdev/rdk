@@ -100,7 +100,7 @@
     },
     "apps/vision-demo": {
       "name": "rdk-vision-demo",
-      "version": "0.0.3",
+      "version": "0.1.0",
       "dependencies": {
         "@ark-ui/react": "^5.40.1",
         "@mediapipe/tasks-vision": "^1.0.0",
@@ -127,7 +127,7 @@
     },
     "packages/rdk": {
       "name": "@omnidotdev/rdk",
-      "version": "0.16.0",
+      "version": "0.17.0",
       "dependencies": {
         "zustand": "^5.0.9",
       },
@@ -163,7 +163,7 @@
         "onnxruntime-web": "^1.22.0",
         "react": "^19.2.0",
         "react-dom": "^19.2.0",
-        "three": "^0.185.0",
+        "three": "^0.185.0 || ^0.187.0",
       },
       "optionalPeers": [
         "@ar-js-org/ar.js",
