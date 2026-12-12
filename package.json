@@ -3,7 +3,7 @@
   "description": "Reality Development Kit, a unified React-first XR engine",
   "private": true,
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.4.5",
   "workspaces": [
     "packages/*",
     "apps/*"
