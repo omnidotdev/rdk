@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   release:
-    uses: omnidotdev/.github/.github/workflows/release.yml@master
+    uses: omnidotdev/.github/.github/workflows/release.yml@32f1235054e9ee746732223fcee285628b6ad3b5 # master
     secrets: inherit
     with:
       node-version: "26"
