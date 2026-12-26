@@ -17,7 +17,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/react": "^19.2.7",
     "@types/react-dom": "^19.2.3",
-    "@types/three": "^0.187.0",
+    "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^6.0.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.0",
@@ -33,6 +33,6 @@
     "lucide-react": "^1.82.0",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
-    "three": "^0.187.0"
+    "three": "^0.188.0"
   }
 }
